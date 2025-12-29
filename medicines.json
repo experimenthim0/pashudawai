@@ -1,0 +1,92 @@
+[
+  {
+    "id": "med1",
+    "name": "Amoxicillin",
+    "type": "Tablet",
+    "amount": "250mg",
+    "whenToUse": "Bacterial infection, respiratory tract infection (Bacterial infection aur saans ki nali ke infection ke liye)",
+    "descriptionEn": "Broad-spectrum penicillin antibiotic for bacterial infections",
+    "category": "Antibiotic"
+  },
+  {
+    "id": "med2",
+    "name": "Meloxicam",
+    "type": "Injection",
+    "amount": "20ml",
+    "whenToUse": "Pain, inflammation aur fever (Dard, sujan aur bukhar ke liye)",
+    "descriptionEn": "NSAID for pain relief and inflammation",
+    "category": "NSAID"
+  },
+  {
+    "id": "med3",
+    "name": "Ivermectin",
+    "type": "Syrup",
+    "amount": "10ml",
+    "whenToUse": "Parasitic infection (Keede-makode ya parasite infection ke liye)",
+    "descriptionEn": "Antiparasitic for worms and mites",
+    "category": "Antiparasitic"
+  },
+  {
+    "id": "med4",
+    "name": "Oxytetracycline",
+    "type": "Tablet",
+    "amount": "500mg",
+    "whenToUse": "Broad-spectrum bacterial infection (Alag-alag type ke bacterial infection ke liye)",
+    "descriptionEn": "Broad-spectrum antibiotic",
+    "category": "Antibiotic"
+  },
+  {
+    "id": "med5",
+    "name": "Vitamin AD3E",
+    "type": "Injection",
+    "amount": "10ml",
+    "whenToUse": "Nutritional deficiency (Poshan ki kami ke liye)",
+    "descriptionEn": "Vitamin supplement for growth and health",
+    "category": "Vitamin/Supplement"
+  },
+  {
+    "id": "med6",
+    "name": "Paracetamol",
+    "type": "Tablet",
+    "amount": "500mg",
+    "whenToUse": "Fever aur mild pain (Bukhar aur halka dard jaise headache ke liye)",
+    "descriptionEn": "Common pain reliever and fever reducer",
+    "category": "Analgesic/Antipyretic"
+  },
+  {
+    "id": "med7",
+    "name": "Ceftriaxone",
+    "type": "Injection",
+    "amount": "1g",
+    "whenToUse": "Severe bacterial infection jaise pneumonia, meningitis (Gambhir bacterial infection ke liye)",
+    "descriptionEn": "Broad-spectrum cephalosporin antibiotic",
+    "category": "Antibiotic"
+  },
+  {
+    "id": "med8",
+    "name": "Albendazole",
+    "type": "Tablet",
+    "amount": "400mg",
+    "whenToUse": "Worm infection (Pet me keede nikalne ke liye)",
+    "descriptionEn": "Deworming medicine effective against parasitic worms",
+    "category": "Antiparasitic"
+  },
+  {
+    "id": "med9",
+    "name": "Diclofenac",
+    "type": "Injection",
+    "amount": "75mg",
+    "whenToUse": "Joint pain, muscle pain aur inflammation (Jodo ka dard, manspeshiyo ka dard aur sujan)",
+    "descriptionEn": "NSAID used for pain and inflammation",
+    "category": "NSAID"
+  },
+  {
+    "id": "med10",
+    "name": "Calcium + Vitamin D3",
+    "type": "Tablet",
+    "amount": "500mg",
+    "whenToUse": "Weak bones aur calcium deficiency (Haddiyan kamzor hone par, calcium ki kami me)",
+    "descriptionEn": "Supplement for bone health",
+    "category": "Vitamin/Supplement"
+  }
+]
