@@ -3,7 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PashuDawai - Doctor App</title>
+    <title>PashuDawai - Veterinary Medicine Prescription Generator</title>
+    <meta name="description" content="PashuDawai is a web-based application for veterinarians to quickly generate and send medicine prescriptions to farmers via WhatsApp as a PDF.">
+    <meta name="keywords" content="veterinary, medicine, prescription, generator, pashu dawai, doctor app, animal healthcare, livestock, farmer support">
+    <meta name="author" content="Nikhil Yadav">
+    <link rel="canonical" href="https://pashudawai.vercel.app/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://pashudawai.vercel.app/">
+    <meta property="og:title" content="PashuDawai - Veterinary Medicine Prescription Generator">
+    <meta property="og:description" content="Quickly create and share veterinary prescriptions with farmers.">
+    <meta property="og:image" content="https://pashudawai.vercel.app/preview.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://pashudawai.vercel.app/">
+    <meta property="twitter:title" content="PashuDawai - Veterinary Medicine Prescription Generator">
+    <meta property="twitter:description" content="Quickly create and share veterinary prescriptions with farmers.">
+    <meta property="twitter:image" content="https://pashudawai.vercel.app/preview.jpg">
+    
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -88,7 +107,7 @@
                 </div>
                 <div>
                     <label for="farmerPhone" class="block text-gray-700 text-sm font-medium mb-2">Farmer's Phone Number</label>
-                    <input type="tel" id="farmerPhone" placeholder="+919876543210" class="focus:ring-blue-500 focus:border-blue-500">
+                    <input type="tel" id="farmerPhone" placeholder="9876543210" class="focus:ring-blue-500 focus:border-blue-500">
                 </div>
             </div>
             <div class="mt-6">
@@ -140,6 +159,12 @@
                 <button id="messageBoxCloseBtn" class="btn-primary px-4 py-2 text-base mt-4 hidden">OK</button>
             </div>
         </div>
+
+
+    </div>
+
+    <div class="w-screen h-10 text-center">
+   <p>Developed By <a href="https://nikhilspace0148.netlify.app/" class="underline font-semibold">Nikhil Yadav</a></p>
     </div>
 
     <script>
@@ -439,7 +464,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const whatsappMsg = `Dear farmer, please find your animal's prescription PDF downloaded on your device.\n\nDoctor: ${doctorName || 'Veterinarian'}\nDate: ${new Date().toLocaleDateString('en-IN')}`;
                 
                 setTimeout(() => {
-                    window.open(`https://wa.me/${farmerPhone}?text=${encodeURIComponent(whatsappMsg)}`, '_blank');
+                    window.open(`https://wa.me/+91${farmerPhone}?text=${encodeURIComponent(whatsappMsg)}`, '_blank');
                     showMessageBox("PDF downloaded! WhatsApp opened. Please attach the downloaded PDF manually.", false, true);
                 }, 500);
 
